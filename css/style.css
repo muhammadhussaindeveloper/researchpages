@@ -14,6 +14,35 @@
     --tea-green: #CCD5AE;
 }
 
+.prosto-one-regular {
+  font-family: "Prosto One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.style-script-regular {
+  font-family: "Style Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.arial {
+    font-family: Arial, sans-serif;
+}
+
+.times-new-roman {
+    font-family: "Times New Roman", serif;
+}
+
+.roboto {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 450;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
 body {
     background-color: #FEFAE0;
     font-family: arial;
@@ -210,7 +239,7 @@ html::-webkit-scrollbar-thumb:hover {
     border-radius: 0px;
     width: 150px;
     outline: none;
-    font-size: 18px;
+    font-size: 15px;
     margin: 6px 0 6px 0;
     background-color: transparent;
 }
@@ -261,19 +290,16 @@ html::-webkit-scrollbar-thumb:hover {
 
 .pages {
     /* border: 1px solid black; */
-    display: flex;
     padding: 130px 0px 10px 0px;
+    display: flex;
     justify-content: center;
 }
 
-.pages textarea {
-    resize: none;
-    margin: 10px auto auto auto;
-    font-size: 18px;
+.editor {
     width: 80%;
-    background-color: var(--cornsilk);
-    overflow: hidden;
+    font-size: 20px;
+}
+
+.editor:focus {
     outline: none;
-    font-family: arial;
-    border: 0px solid black;
 }
